@@ -1,4 +1,6 @@
 ### Invited Beta Testers
+If you do not have an invite to the Google Actions project, [use these instructions](https://github.com/koush/scrypted.app/wiki/Google-Home-Setup-(no-invite)) instead.
+
 * Open invite mail and accept, opening the Actions on Google developer console.
 * Go to Release in the sidebar.
 * Click the three dots next to the Current Release.
