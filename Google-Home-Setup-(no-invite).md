@@ -9,7 +9,7 @@ You will need to follow the instructions here, and use the following data:
 * OAuth
   * Type: Auth Code
   * client id: google
-  * client secret: can be anything, is currently NOT checked, and this WILL change once past certification. Oauth2 aud is checked on tokens to prevent any old token from being used.
+  * client secret: can be anything, is currently NOT checked, and this WILL change once past certification, and the action is available to the general public. Oauth2 aud is checked on tokens to prevent any old token from being used.
   * Auth url: https://home.scrypted.app/_punch/auth
   * Token url: https://home.scrypted.app/_punch/auth/refresh
 
