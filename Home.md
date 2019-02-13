@@ -1,1 +1,1 @@
-If you want an invite to the alpha, hit me up on [Twitter](https://twitter.com/koush).
+If you want an invite to the [Scrypted](https://scrypted.app) alpha, hit me up on [Twitter](https://twitter.com/koush).
