@@ -1,0 +1,15 @@
+### Setup Instructions
+
+
+This is more complicated and will require you set up a Google Smart Home Action project.
+You will need to follow the instructions here, and use the following data:
+
+* Fulfillment URL: https://home.scrypted.app/web/component/home/endpoint
+* OAuth
+  * Type: Auth Code
+  * client id: google
+  * client secret: can be anything, is currently NOT checked, and this WILL change once past certification.
+  * Auth url: https://home.scrypted.app/_punch/auth
+  * Token url: https://home.scrypted.app/_punch/auth/refresh
+
+![actions_on_google](https://user-images.githubusercontent.com/73924/52752060-69f12a00-2fa6-11e9-9e60-aac0961eb6f0.png)
