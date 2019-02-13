@@ -1,5 +1,6 @@
 ### Setup Instructions
 
+If you have an invite to the Google Actions project, [use these instructions](https://github.com/koush/scrypted.app/wiki/Google-Home-Setup) instead.
 
 This is more complicated and will require you set up a Google Smart Home Action project.
 You will need to follow the instructions here, and use the following data:
