@@ -1,1 +1,1 @@
-Welcome to the scrypted.app wiki!
+If you want an invite to the alpha, hit me up on [Twitter](https://twitter.com/koush).
