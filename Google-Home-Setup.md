@@ -5,3 +5,8 @@
 * Click "Test This Version" in the context menu.
 
 ![actions_on_google](https://user-images.githubusercontent.com/73924/52751565-b176b680-2fa4-11e9-85eb-5a92ac8638ac.png)
+
+* You should now be able to link Google Home with Scrypted.
+
+![screenshot-1550100903656](https://user-images.githubusercontent.com/73924/52751620-f6025200-2fa4-11e9-8b52-4eaa1423fd25.jpg)
+![screenshot-1550100944954](https://user-images.githubusercontent.com/73924/52751638-0dd9d600-2fa5-11e9-984b-f9f252d7ad78.jpg)
