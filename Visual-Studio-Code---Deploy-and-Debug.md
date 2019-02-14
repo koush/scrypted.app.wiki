@@ -1,9 +1,12 @@
 ## Setup
 
-1. Create a Plugin (Library, for now)
+1. Open Scrypted's web console, go to the Plugin component, and create a new Script. Set the type to Library (just the easiest to get started with).
 2. Click the Debug button. This sets the script as the deployment and debug target for VS Code.
 2. Download and open the [sample](https://github.com/koush/scrypted-vscode)
 3. Set the IP of your Android in your [settings.json](https://github.com/koush/scrypted-vscode/blob/master/.vscode/settings.json).
 4. Set some breakpoints, and press the Launch (Scrypted Debugger) button.
 
 ![main_js_ _scrypted-lifx](https://user-images.githubusercontent.com/73924/52758610-cdd31d00-2fbd-11e9-8ab1-a83925172d0d.png)
+
+## Examples
+The aforementioned repository is just a starter project that prints some stuff to the log. There are many [full samples](https://github.com/koush/scrypted.app/wiki/Integrations#devices) available as well.
