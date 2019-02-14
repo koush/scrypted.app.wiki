@@ -1,4 +1,4 @@
-If you want an invite to the [Scrypted](https://scrypted.app) alpha, fill this out. Just need your email:
+If you want an invite to the [Scrypted](https://scrypted.app) alpha, fill this out.
 
 [Signup](https://goo.gl/forms/s8E4xD6NuOGxihKy2)
 
