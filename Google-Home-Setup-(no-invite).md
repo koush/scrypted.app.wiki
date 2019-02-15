@@ -2,7 +2,7 @@
 
 If you have an invite to the Google Actions project, [use these instructions](https://github.com/koush/scrypted.app/wiki/Google-Home-Setup) instead.
 
-This is more complicated and will require you set up a Smart Home Action project on the [Google Actions Console](https://console.actions.google.com/u/0/).
+This is a bit more involved and will require you set up a Smart Home Action project on the [Google Actions Console](https://console.actions.google.com/u/0/).
 You will need to follow the instructions here, and use the following data:
 
 * Fulfillment URL: https://home.scrypted.app/web/component/home/endpoint
