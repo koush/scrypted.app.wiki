@@ -12,5 +12,7 @@ If you do not have an invite to the Google Actions project, [use these instructi
 
 # Linking
 
+Open the Google Home mobile app, and link Scrypted as follows:
+
 ![screenshot-1550100903656](https://user-images.githubusercontent.com/73924/52751620-f6025200-2fa4-11e9-8b52-4eaa1423fd25.jpg)
 ![screenshot-1550100944954](https://user-images.githubusercontent.com/73924/52751638-0dd9d600-2fa5-11e9-984b-f9f252d7ad78.jpg)
