@@ -15,4 +15,6 @@ You will need to follow the instructions here, and use the following data:
 
 ![actions_on_google](https://user-images.githubusercontent.com/73924/52752060-69f12a00-2fa6-11e9-9e60-aac0961eb6f0.png)
 
+Once everything is set up, go to the Build button in the sidebar, and click "Test" for it to show up in your list of Google Home services.
+
 With a project set up, you can now complete the [linking instructions](https://github.com/koush/scrypted.app/wiki/Google-Home-Setup).
