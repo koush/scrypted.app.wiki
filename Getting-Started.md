@@ -14,5 +14,5 @@
 
 # Connect Google Home, Amazon Alexa, Apple HomeKit
 * HomeKit - Use the iOS Home app and pair with the [Scrypted pairing code](https://home.scrypted.app/web/component/homekit/)
-* [Google Home](https://github.com/koush/scrypted.app/wiki/Google-Home-Setup) - Request access to the Google Action, or do a manual setup.
+* [Google Home](https://github.com/koush/scrypted.app/wiki/Google-Home-Setup) - Request access to the Google Action, or do a [manual setup](https://github.com/koush/scrypted.app/wiki/Google-Home-Setup).
 * Amazon Alexa - Request access to the Alexa Skill.
