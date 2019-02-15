@@ -8,7 +8,7 @@ If you do not have an invite to the Google Actions project, [use these instructi
 
 ![actions_on_google](https://user-images.githubusercontent.com/73924/52751565-b176b680-2fa4-11e9-85eb-5a92ac8638ac.png)
 
-* You should now be able to link Google Home with Scrypted.
+* You should now be able to link Google Home with Scrypted in the Google Home mobile app.
 
 # Linking
 
