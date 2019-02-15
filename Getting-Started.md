@@ -7,7 +7,7 @@
 
 # First Things
 * You'll want to add some new devices. You can do that by installing [plugins](https://home.scrypted.app/web/component/script/install) which will find them for you. Common plugins to install:
- * Lifx
- * Hue
- * SmartThings
- * Chromecast
+  * Lifx
+  * Hue
+  * SmartThings
+  * Chromecast
