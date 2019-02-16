@@ -1,5 +1,5 @@
 # Setup for Basic Control
-* (Install the SmartThings)[https://home.scrypted.app/web/component/script/install] plugin in the Scrypted web console
+* [Install the SmartThings plugin](https://home.scrypted.app/web/component/script/install] in the Scrypted web console
 * Follow the notification within Scrypted to get a SmartThings personal access token and provide it.
 
 # Events and Device state
