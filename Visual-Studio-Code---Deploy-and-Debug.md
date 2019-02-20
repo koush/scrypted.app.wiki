@@ -1,6 +1,7 @@
 ## Setup
 
-1. Open Scrypted's web console, go to the Plugin component, and create a new Script. Set the type to Library (just the easiest to get started with).
+1. Open Scrypted's web console, go to the Plugin component, and create a new Script.
+2. Set the type to Device. Select/check the OnOff interface. Save.
 2. Click the Debug button. This sets the script as the deployment and debug target for VS Code.
 2. Download and open the [sample](https://github.com/koush/scrypted-vscode)
 3. Set the IP of your Android in your [settings.json](https://github.com/koush/scrypted-vscode/blob/master/.vscode/settings.json).
