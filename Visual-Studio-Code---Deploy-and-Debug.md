@@ -1,5 +1,6 @@
 ## Setup
 
+1. Install the [VSCode Duktape Debugger extension](https://marketplace.visualstudio.com/items?itemName=koush.duk-debug)
 1. Open Scrypted's web console, go to the Plugin component, and create a new Script.
 2. Set the type to Device. Select/check the OnOff interface. Save.
 2. Click the Debug button. This sets the script as the deployment and debug target for VS Code.
