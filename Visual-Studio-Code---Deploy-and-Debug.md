@@ -8,6 +8,7 @@
 3. In the sample's directory, run: npm install
 3. Set the IP of your Android in your [settings.json](https://github.com/koush/scrypted-vscode/blob/master/.vscode/settings.json).
 4. Set some breakpoints, and press the Launch (Scrypted Debugger) button.
+5. In the Scrypted Management Console, turn the virtual light on and off. The breakpoints you set will be hit.
 
 ![main_js_ _scrypted-lifx](https://user-images.githubusercontent.com/73924/52758610-cdd31d00-2fbd-11e9-8ab1-a83925172d0d.png)
 
