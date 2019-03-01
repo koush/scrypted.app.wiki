@@ -5,6 +5,7 @@
 2. Set the type to Device. Select/check the OnOff interface. Save.
 2. Click the Debug button. This sets the script as the deployment and debug target for VS Code.
 2. Download or Git clone the [sample](https://github.com/koush/scrypted-vscode) and open it in VS Code.
+3. In the sample's directory, run: npm install
 3. Set the IP of your Android in your [settings.json](https://github.com/koush/scrypted-vscode/blob/master/.vscode/settings.json).
 4. Set some breakpoints, and press the Launch (Scrypted Debugger) button.
 
