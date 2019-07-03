@@ -7,7 +7,7 @@ This requires a SmartApp to be installed.
 1. Open the [SmartApps console in SmartThings](https://graph.api.smartthings.com/ide/apps)
 2. Add a repository ![smartapps](https://user-images.githubusercontent.com/73924/52896047-47623b00-3177-11e9-8481-b5dd22706f7b.png)
   * Owner: koush
-  * Repository: scrypted-smartthings
+  * Name: scrypted-smartthings
 3. Click Update from Repo and install scrypted-smartthings
 4. Click the Scrypted SmartApp
   * App Settings - Enable Oauth
