@@ -14,4 +14,7 @@ This requires a SmartApp to be installed.
   * App Settings - Enable Oauth
   * Save
   * Publish
-5. In SmartThings mobile app, install the newly imported SmartApp. Set it up.
+5. In SmartThings mobile app, install the newly imported SmartApp:
+  * Automations Tab
+  * My Apps
+  * Scrypted Bridge
