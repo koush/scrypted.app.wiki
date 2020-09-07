@@ -1,3 +1,7 @@
+# Google Home is now approved
+
+These instructions are no longer necessary.
+
 ### Setup Instructions
 
 If you have an invite to the Google Actions project, [use these instructions](https://github.com/koush/scrypted.app/wiki/Google-Home-Setup) instead.
