@@ -16,5 +16,5 @@ Here is a current list of some of the [supported plugins.](https://github.com/ko
 
 # Connect Google Home, Amazon Alexa, Apple HomeKit
 * HomeKit - Use the iOS Home app and pair with the [HomeKit pairing code](https://home.scrypted.app/web/component/homekit/)
-* [Google Home](https://github.com/koush/scrypted.app/wiki/Google-Home-Setup) - Request access to the Google Action and [enable the test service for your account](https://github.com/koush/scrypted.app/wiki/Google-Home-Setup), or do a [manual setup](https://github.com/koush/scrypted.app/wiki/Google-Home-Setup).
+* [Google Home](https://github.com/koush/scrypted.app/wiki/Google-Home-Setup) - Connect Scrypted with the Google Home app on mobile
 * Amazon Alexa - Request access to the Alexa Skill.
